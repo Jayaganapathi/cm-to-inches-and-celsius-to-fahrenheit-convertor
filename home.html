@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Unit Converter</title>
+<link rel="stylesheet" href="conventor.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>CM TO INCHES</h2>
+  <input type="text" id="cmInput" placeholder="lenth in cm">
+  <button onclick="convertCmToInches()">convert to inches</button>
+
+  <h2>CELSIUS TO FAHRENHEIT</h2>
+  <input type="text" id="celsiusInput" placeholder="CELSIUS">
+  <button onclick="convertCelsiusToFahrenheit()">convert to fahrenheit</button>
+</div>
+
+<script>
+function convertCmToInches() {
+  var cm = document.getElementById("cmInput").value;
+  var inches = cm * 0.393701;
+  alert(cm + " centimeters is equal to " + inches + " inches.");
+}
+
+function convertCelsiusToFahrenheit() {
+  var celsius = document.getElementById("celsiusInput").value;
+  var fahrenheit = (celsius * 9/5) + 32;
+  alert(celsius + " degrees Celsius is equal to " + fahrenheit + " degrees Fahrenheit.");
+ 
+}
+console.log(celsius)
+</script> 
+
+</body>
+</html>
